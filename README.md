@@ -8,7 +8,7 @@
 
 1. Quais bairros têm os aluguéis mais caros?
 2. Imóveis maiores têm aluguel mais caro?
-3. Imóveis mobiliados têm aluguel maior? (teste de hipótese)
+3. Imóveis mobiliados têm aluguel maior?
 
 ## Principais conclusões
 
